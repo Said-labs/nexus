@@ -1,0 +1,2 @@
+Copyright (c) 2026. NEXUS Learning Lab starter project.
+You may modify this project for personal and educational use.

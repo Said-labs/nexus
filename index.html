@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090f1e">
+  <meta name="description" content="NEXUS Interactive Learning Lab — laboratorium digital untuk tujuh mata kuliah.">
+  <title>NEXUS — Interactive Learning Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script defer src="./config.js"></script>
+  <script defer src="./data.js"></script>
+  <script defer src="./visualizers.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" data-view="overview"><span class="brand-mark">N</span><span>NEXUS<small>INTERACTIVE LEARNING LAB</small></span></a>
+      <div class="side-label">WORKSPACE</div>
+      <button class="nav-link active" data-view="overview"><span>◫</span> Overview</button>
+      <button class="nav-link" data-view="courses"><span>▦</span> Semua Mata Kuliah</button>
+      <button class="nav-link" data-view="practice"><span>⌁</span> Practice Center</button>
+      <button class="nav-link" data-view="notes"><span>▤</span> Notebook</button>
+      <div class="side-label side-label-spaced">LABORATORIES</div>
+      <div id="course-nav" class="course-nav"></div>
+      <div class="sidebar-bottom">
+        <div class="storage-card"><span class="status-dot"></span><div><b id="storage-label">Local mode</b><small id="storage-detail">Data tersimpan di browser</small></div></div>
+        <button class="nav-link" data-view="settings"><span>⚙</span> Pengaturan & Data</button>
+      </div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar">
+        <button class="icon-btn mobile-menu" id="mobile-menu" aria-label="Buka menu">☰</button>
+        <div class="breadcrumb">NEXUS <span>/</span> <b id="breadcrumb-current">Overview</b></div>
+        <div class="top-actions"><span class="live-pill"><i></i> LEARNING ENVIRONMENT</span><button class="avatar" title="Profil lokal">S</button></div>
+      </header>
+      <section class="content" id="content" aria-live="polite"></section>
+      <footer class="footer"><span>NEXUS LAB <b>•</b> Built for curious minds</span><span>Materi mengikuti silabus dosen masing-masing.</span></footer>
+    </main>
+  </div>
+  <div class="toast-region" id="toast-region" aria-live="polite"></div>
+</body>
+</html>
